@@ -1,3 +1,4 @@
+# To test the SCM polling
 def add(a, b):
     return a + b
 
